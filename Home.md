@@ -8,4 +8,5 @@ El trabajo en equipo que pudimos experimentar, nos deja una clara percepción, d
 >  Claudio Miguel Olivera Gonzalez, Scrum master.
 
 
+***
 
