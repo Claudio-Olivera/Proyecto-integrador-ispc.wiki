@@ -21,8 +21,7 @@ Pueden haber sido vulneradas la ley 25.326 PROTECCION DE LOS DATOS PERSONALES y 
 
 ## 3) Si tú fueras uno de los dueños de los animalitos fotografiados cuyos datos personales fueron expuestos; ¿Dónde podrías denunciarlos y por qué?
 
-Mis derechos respecto de la publicación de mis datos están comprendidos en la ley 25.326 y creo que si, podría denunciarlos por medio de TAD (Tramites a distancia) o puedo hacerlo personalmente o mediante correo postal.
-Dirección: [Av. Pte. Julio A. Roca 710 - 2° piso -Ciudad Autónoma de Buenos Aires. Código postal: C1067ABP. Horario: 9.30 a 17.30 hs.
+Mis derechos respecto de la publicación de mis datos están comprendidos en la ley 25.326 y creo que si, podría denunciarlos por medio de TAD (Tramites a distancia) o puedo hacerlo personalmente o mediante correo postal, en Av. Pte. Julio A. Roca 710 - 2° piso -Ciudad Autónoma de Buenos Aires. Código postal: C1067ABP. Horario: 9.30 a 17.30 hs.
 
 Aquí cabe destacar que en el articulo 5 inciso "c" se indica que mientras se trate de listados cuyos datos se limiten a nombre, documento nacional de identidad, identificación tributaria o previsional, ocupación, fecha de nacimiento y domicilio, no se necesita de mi consentimiento, pero teniendo en cuenta que la publicación de los mismos es con fines comerciales o de promoción y que no se me informó debidamente del uso de mis datos y/o se están utilizado con fines diferentes a los que me fuesen dichos en el momento de la solicitud, considero que se se vulneran obligaciones, por parte de los interesados en mis datos.
 
