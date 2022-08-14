@@ -7,6 +7,12 @@ El trabajo en equipo que pudimos experimentar, nos deja una clara percepción, d
 
 >  Claudio Miguel Olivera González, Scrum master.
 
+Lo que salió bien fue la comunicación con los miembros del equipo y el compromiso que tuvieron las personas que si trabajaron para poder llevar acabo el sprint de la mejor manera. Aprendimos cosas nuevas y hemos avanzado desde que comenzó el sprint. 
+Lo que podemos mejorar es empezar las tareas con más tiempo. También hubo conflictos en el entendimiento de las tareas y eso tuvo consecuencias al momento de llevar acabo las HU. Propongo mejorar la organización del equipo.
+Plan de acción: seguir trabajando para mejorar la comunicación y dedicar más tiempo al entendimiento de las HU durante la planning para que durante el desarrollo del sprint no surjan tantas dudas y contratiempos. 
+
+>  Giselle Chaumont Mohr. Dev.
+
 
 ***
 # Ética y Deontología Profesional: Caso práctico.
