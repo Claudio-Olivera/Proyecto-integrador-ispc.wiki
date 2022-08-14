@@ -17,7 +17,7 @@ Si se pueden haber cometido infracciones porque se publicaron datos personales q
 
 ## 2) Si la respuesta a la pregunta anterior fue contestada afirmativamente, responde: ¿Qué leyes, decretos y/o normas aprendidas pueden haber sido vulneradas?
 
-Pueden haber sido vulneradas la ley 25.326 PROTECCION DE LOS DATOS PERSONALES y la normativa vigente. 
+Pueden haber sido vulneradas la ley 25.326 PROTECCION DE LOS DATOS PERSONALES y la normativa vigente.
 
 ## 3) Si tú fueras uno de los dueños de los animalitos fotografiados cuyos datos personales fueron expuestos; ¿Dónde podrías denunciarlos y por qué?
 
