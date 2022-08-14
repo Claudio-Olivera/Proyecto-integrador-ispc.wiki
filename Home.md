@@ -13,6 +13,11 @@ Plan de acción: seguir trabajando para mejorar la comunicación y dedicar más 
 
 >  Giselle Chaumont Mohr. Dev.
 
+Voy a destacar muy especialmente la colaboración del grupo, la dedicación al momento de responder consultas, el aprendizaje de nuevos contenidos entre todos priorizando la idea de que estemos mas o menos al mismo nivel de conocimiento para poder encarar mejor las actividades.
+Mirando hacia el futuro considero que la comunicación en tiempo podría mejorar, que podemos mejorar la organización, aún cuando se respeto la distribución de consignas, creo que podemos desarrollar los trabajos con mas antelación.
+Aún así creo que el trabajo conjunto fue muy positivo.
+
+>  Ricardo Thalhuen Moraga Cortez.
 
 ***
 # Ética y Deontología Profesional: Caso práctico.
