@@ -34,9 +34,9 @@ Pueden haber sido vulneradas la ley 25.326 PROTECCION DE LOS DATOS PERSONALES y 
 
 Mis derechos respecto de la publicación de mis datos están comprendidos en la ley 25.326 y creo que si, podría denunciarlos por medio de TAD (Tramites a distancia) o puedo hacerlo personalmente o mediante correo postal, en Av. Pte. Julio A. Roca 710 - 2° piso -Ciudad Autónoma de Buenos Aires. Código postal: C1067ABP. Horario: 9.30 a 17.30 hs.
 
-Aquí cabe destacar que en el artículo 5 inciso "c" de la ley 25.326, se indica que mientras se trate de listados cuyos datos se limiten a nombre, documento nacional de identidad, identificación tributaria o previsional, ocupación, fecha de nacimiento y domicilio, no se necesita de mi consentimiento, pero teniendo en cuenta que la publicación de los mismos es con fines comerciales o de promoción y que no se me informó debidamente del uso de mis datos y/o se están utilizado con fines diferentes a los que me fuesen dichos en el momento de la solicitud, considero que si se vulneran obligaciones, por parte de los interesados en mis datos.
+Aquí cabe destacar que en el artículo 5 inciso "c" de la ley 25.326, se indica que mientras se trate de listados cuyos datos se limiten a nombre, documento nacional de identidad, identificación tributaria o previsional, ocupación, fecha de nacimiento y domicilio, no se necesita de mi consentimiento, pero teniendo en cuenta que la publicación de los mismos es con fines comerciales o de promoción y que no se me informó debidamente del uso de mis datos y/o se están utilizado con fines diferentes a los que me fuesen dichos en el momento de la solicitud, considero que si se vulneran obligaciones, por parte de los interesados en el manejo de mis datos, principalmente por no haberme solicitado por la vía correspondiente mi pleno consentimiento.
 
-Creo que se vulneraron los siguientes artículos de la ley 25.326, (suponiendo que los datos subidos sean correctos, porque de lo contrario, más artículos serían parte de esta lista) : 
+Creo que se vulneraron los siguientes artículos de la ley 25.326, (suponiendo que los datos subidos sean correctos, porque de lo contrario, más artículos formarían parte de esta lista) : 
 * artículo 4 inciso 1, 3 y 6
 * artículo 6 incisos a, b, c, d, e
 * articulo 11 inciso 1
