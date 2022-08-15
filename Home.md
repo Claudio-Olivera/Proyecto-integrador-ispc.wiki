@@ -19,6 +19,12 @@ Aún así creo que el trabajo conjunto fue muy positivo.
 
 >  Ricardo Thalhuen Moraga Cortez.
 
+Excelente articulación del grupo, considero que el desarrollo del cuatrimestre fue fructífero y hemos superado los diversos obstáculos que implica esta modalidad, se pudo realizar cada Sprint sin dificultades.
+En relación a los plazos estipulados para la entrega de los trabajos se debería comunicar con mas tiempo, o prever un cronograma de trabajos prácticos.
+Respecto del equipo podría ser la comunicación y la organización metas a mejorar a corto plazo, por lo cual hacer reuniones programadas seria perfecto, pero igualmente quiero destacar la excelente labor hecha.
+
+>  Félix Nicolás Morales.
+
 ***
 # Ética y Deontología Profesional: Caso práctico.
 
